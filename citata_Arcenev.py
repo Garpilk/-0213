@@ -77,7 +77,7 @@ def main(page: ft.Page):
         border_radius=12,
     )
 
-    def on_button_click(e):
+    def on_button_click():
         quote_text.value = quote_generator.get_random_quote()
         page.update()
 
